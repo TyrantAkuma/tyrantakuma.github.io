@@ -138,10 +138,10 @@ const vertexShader = /* glsl */ `
     vec4 mvPosition = modelViewMatrix * vec4(pos, 1.0);
     gl_Position = projectionMatrix * mvPosition;
 
-    // Keep grains minute even when dissolved into mist (no thick blobs)
-    float baseSize = mix(0.85, 1.48, aLum);
-    float mistScale = mix(1.0, 0.72 + 0.32 * aSeed.y, clamp(mist, 0.0, 1.0));
-    gl_PointSize = baseSize * mistScale * uPixelRatio * uPointScale * (2.6 / max(-mvPosition.z, 0.5));
+    // Keep grains minute & smooth even when dissolved into mist
+    float baseSize = mix(1.35, 2.25, aLum);
+    float mistScale = mix(1.0, 0.68 + 0.30 * aSeed.y, clamp(mist, 0.0, 1.0));
+    gl_PointSize = max(1.5, baseSize * mistScale * uPixelRatio * uPointScale * (2.6 / max(-mvPosition.z, 0.5)));
   }
 `;
 
@@ -157,9 +157,9 @@ const fragmentShader = /* glsl */ `
     float dist = length(centered);
     if (dist > 0.5) discard;
 
-    // Crisp grain at rest for clear facial features, softening into mist on hover
-    float edgeSoftness = mix(0.14, 0.48, clamp(vMist, 0.0, 1.0));
-    float alpha = 1.0 - smoothstep(0.5 - edgeSoftness, 0.5, dist);
+    // Smooth anti-aliased grain at rest, softening into delicate mist on hover
+    float innerEdge = mix(0.24, 0.02, clamp(vMist, 0.0, 1.0));
+    float alpha = 1.0 - smoothstep(innerEdge, 0.5, dist);
 
     // Fade outer vignette & attenuate opacity into delicate mist on hover
     alpha *= vEdge;

@@ -23,6 +23,11 @@ export default function HeroSection() {
               <a href="#work" className="hero-link">Explore selected work <ArrowUpRight size={15} /></a>
               <a href="#about" className="hero-link hero-link--quiet">About Harshit</a>
             </div>
+            <div className="hero-mobile-spec" aria-label="Profile highlights">
+              <div><span>INSTITUTION</span><strong>VIT CHENNAI · CSE</strong></div>
+              <div><span>PATENT</span><strong>202641105832</strong></div>
+              <div><span>FOCUS</span><strong>SYSTEMS &amp; ROBOTICS</strong></div>
+            </div>
           </div>
         </div>
         <div className="hero-stage__art"><ObsidianHeroScene /></div>
