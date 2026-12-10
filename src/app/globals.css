@@ -21,17 +21,17 @@
 html {
   background-color: #050505;
   color: #F1F1F1;
-  scroll-behavior: smooth;
+  scroll-behavior: auto;
   color-scheme: dark;
 }
 
 body {
-  background-color: #050505;
+  background-color: #070707;
   color: #F1F1F1;
   font-family: var(--font-sans);
   overflow-x: hidden;
-  selection-background-color: #303030;
-  selection-color: #F1F1F1;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
 }
 
 ::selection {
@@ -39,9 +39,6 @@ body {
   color: #FFFFFF;
 }
 
-/* Editorial / fluid field system */
-body { background: #070707; }
-html { scroll-behavior: auto; }
 a, button { -webkit-tap-highlight-color: transparent; }
 :focus-visible { outline: 1px solid #c4c4c4; outline-offset: 4px; }
 
@@ -67,8 +64,10 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .hero-link { min-height: 42px; display: inline-flex; gap: 18px; align-items: center; border-top: 1px solid #c4c4c4; padding-top: 9px; font: 11px var(--font-mono); letter-spacing: .06em; color: #eee; transition: color .25s, border-color .25s; }
 .hero-link:hover { color: #999; border-color: #777; }
 .hero-link--quiet { color: #858585; border-color: #383838; }
-.hero-stage__art { position: absolute; top: 2%; right: -8%; width: 66%; height: 96%; z-index: 1; mix-blend-mode: screen; }
+.hero-stage__art { position: absolute; top: 2%; right: -8%; width: 66%; height: 96%; z-index: 1; mix-blend-mode: screen; pointer-events: auto; }
 .liquid-scene { position: relative; width: 100%; height: 100%; min-height: 370px; overflow: hidden; background: radial-gradient(ellipse at 52% 48%, #171717, #080808 65%); }
+.portrait-scene { background: transparent; cursor: crosshair; }
+.still-portrait { width: min(64%, 440px); height: auto; object-fit: contain; opacity: 0.9; mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, #000 45%, transparent 95%); -webkit-mask-image: radial-gradient(ellipse 68% 72% at 50% 48%, #000 45%, transparent 95%); }
 .liquid-scene canvas { display: block; position: absolute; inset: 0; width: 100%; height: 100%; }
 .liquid-scene__grain { pointer-events: none; position: absolute; inset: 0; z-index: 1; opacity: .16; background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.86' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.2'/%3E%3C/svg%3E"); mix-blend-mode: screen; }
 .liquid-scene__caption { position: absolute; z-index: 2; left: 7%; right: 7%; bottom: 7%; display: flex; justify-content: space-between; color: #777; font: 9px var(--font-mono); letter-spacing: .16em; }
@@ -84,8 +83,8 @@ a, button { -webkit-tap-highlight-color: transparent; }
 .hero-bottomline a { display: inline-flex; align-items: center; gap: 10px; color: #c4c4c4; }
 .nav-monogram { height: 32px; min-width: 37px; padding: 0 8px; border: 1px solid #424242; display: grid; place-items: center; color: #eee; font: 11px var(--font-mono); letter-spacing: .08em; }
 .project-row { border-top: 1px solid #303030; padding: 34px 0; }
-.project-preview { background: #101010; border: 1px solid #272727; transition: border-color .35s; }
-.project-preview:hover { border-color: #666; }
+.project-preview { background: #101010; border: 1px solid #272727; transition: border-color .3s ease, background-color .3s ease; }
+.project-preview:hover { background: #141414; border-color: #555; }
 .project-visual { position: relative; width: 100%; flex: 1; min-height: 160px; display: flex; align-items: center; justify-content: center; color: #aaa; font: 9px var(--font-mono); letter-spacing: .13em; }
 .project-visual > b { position: absolute; bottom: 10%; left: 50%; transform: translateX(-50%); font-weight: 400; color: #686868; white-space: nowrap; font-size: 8px; }
 .project-visual--network { background: radial-gradient(ellipse, #202020, #101010 70%); }

@@ -33,15 +33,15 @@ export default function ContactSection() {
       <div className="max-w-7xl mx-auto space-y-16">
         {/* TOP STATUS */}
         <div className="flex items-center justify-between font-mono text-xs text-[#858585] tracking-widest border-b border-[#191919] pb-4">
-          <span>07 // TRANSMISSION ENDPOINT</span>
-          <span>OPEN TO TECHNICAL COLLABORATION & VENTURE DIALOGUE</span>
+          <span>07 // CONTACT</span>
+          <span>OPEN TO INTERNSHIPS & COLLABORATION</span>
         </div>
 
         {/* MONUMENTAL CALLOUT */}
         <div className="space-y-6">
           <h2 className="font-sans text-4xl sm:text-6xl md:text-7xl lg:text-8xl font-bold tracking-tight text-[#F1F1F1] uppercase leading-none">
-            Initiate Direct <br />
-            <span className="text-[#858585]">Transmission.</span>
+            Get in <br />
+            <span className="text-[#858585]">Touch.</span>
           </h2>
           <p className="font-sans text-base sm:text-xl text-[#C4C4C4] max-w-2xl leading-relaxed">
             Interested in discussing software engineering, system design, InsurTech, FinTech, robotics & embedded hardware, or early-stage technology ventures.
@@ -74,8 +74,8 @@ export default function ContactSection() {
               >
                 {copiedEmail ? (
                   <>
-                    <Check className="w-3.5 h-3.5 text-emerald-400" />
-                    <span className="text-emerald-400">COPIED</span>
+                    <Check className="w-3.5 h-3.5 text-[#F1F1F1]" />
+                    <span className="text-[#F1F1F1]">COPIED</span>
                   </>
                 ) : (
                   <>

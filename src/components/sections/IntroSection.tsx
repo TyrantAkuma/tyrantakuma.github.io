@@ -7,23 +7,23 @@ export default function IntroSection() {
   const tenets = [
     {
       index: '01',
-      title: 'First-Principles Co-Design',
+      title: 'Systems & Data',
       description:
-        'Software algorithms cannot be decoupled from the physics of memory cache lines, bus arbitration, or motor rotor inertia. I write software with intimate awareness of the silicon and physical hardware it executes upon.',
+        'Designing indexed relational schemas, bulk ingestion pipelines, and SQL anomaly queries that stay fast under real datasets.',
       icon: Cpu,
     },
     {
       index: '02',
-      title: 'Deterministic Resilience',
+      title: 'Security by Default',
       description:
-        'Systems operating in high-stakes financial underwriting or real-time robotic actuation cannot afford garbage collection pauses or nondeterministic latency spikes. Predictability and bounded execution time always triumph over clever abstractions.',
+        'Protecting sensitive data with AES-256 encryption, SHA-256 integrity checks, role-based access control, and parameterized queries.',
       icon: ShieldCheck,
     },
     {
       index: '03',
-      title: 'Zero Decorative Slop',
+      title: 'Hardware & Firmware',
       description:
-        'Every byte, pointer, and instruction must justify its presence. We reject superficial aesthetics and brittle dependencies in favor of lean, auditable, high-throughput systems that operate without maintenance.',
+        'Integrating microcontrollers, sensors, and Embedded C firmware to bridge software logic with physical robotic prototypes.',
       icon: Zap,
     },
   ];
@@ -38,11 +38,11 @@ export default function IntroSection() {
         <div className="lg:col-span-4 flex flex-col justify-between">
           <div>
             <div className="font-mono text-xs text-[#858585] tracking-widest mb-4">
-              02 // MANIFESTO & DISCIPLINES
+              02 // FOCUS & DISCIPLINES
             </div>
             <h2 className="font-sans text-2xl sm:text-3xl font-bold tracking-tight text-[#F1F1F1] uppercase">
-              The Engineering <br />
-              Substrate.
+              Engineering <br />
+              Focus.
             </h2>
           </div>
 

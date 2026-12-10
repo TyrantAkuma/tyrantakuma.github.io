@@ -67,8 +67,16 @@ export default function ExperimentsSection() {
                 return (
                   <div
                     key={exp.id}
+                    role="button"
+                    tabIndex={0}
                     onMouseEnter={() => setActiveExperiment(exp)}
                     onClick={() => setActiveExperiment(exp)}
+                    onKeyDown={(e) => {
+                      if (e.key === 'Enter' || e.key === ' ') {
+                        e.preventDefault();
+                        setActiveExperiment(exp);
+                      }
+                    }}
                     className={`p-4 sm:p-5 cursor-pointer transition-all flex flex-col sm:flex-row sm:items-center justify-between gap-3 ${
                       isActive
                         ? 'bg-[#151515] border-l-2 border-l-[#F1F1F1]'

@@ -22,7 +22,7 @@ export default function ExperienceSection() {
             </h2>
           </div>
           <div className="font-mono text-xs text-[#858585] tracking-widest">
-            CONTINUOUS TIMELINE // ZERO EXAGGERATION
+            EDUCATION & EXPERIENCE
           </div>
         </div>
 

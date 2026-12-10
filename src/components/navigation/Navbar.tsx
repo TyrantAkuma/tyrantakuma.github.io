@@ -63,21 +63,21 @@ export default function Navbar() {
               </span>
               <div className="flex items-center gap-1.5 font-mono text-[9px] text-[#858585] tracking-widest">
                 <span className="nav-status-dot" />
-                <span className="text-[#858585]">{utcTime || 'SYS_ACTIVE'}</span>
+                <span className="text-[#858585] tabular-nums">{utcTime || 'SYS_ACTIVE'}</span>
               </div>
             </div>
           </Link>
 
           {/* DESKTOP NAVIGATION LINKS */}
           <nav
-            className="hidden md:flex items-center gap-1 bg-[#101010]/90 border border-[#191919] px-3 py-1.5 rounded-full"
+            className="hidden md:flex items-center gap-1 bg-[#101010]/90 border border-[#191919] px-2 py-1 rounded-sm"
             aria-label="Primary Navigation"
           >
             {navItems.map((item) => (
               <a
                 key={item.label}
                 href={item.href}
-                className="px-3.5 py-1 text-[11px] font-mono tracking-widest text-[#858585] hover:text-[#F1F1F1] hover:bg-[#191919] rounded-full transition-all flex items-center gap-1.5"
+                className="px-3 py-1 text-[11px] font-mono tracking-widest text-[#858585] hover:text-[#F1F1F1] hover:bg-[#191919] rounded-xs transition-colors flex items-center gap-1.5"
               >
                 <span className="text-[9px] text-[#858585]">{item.index}</span>
                 <span>{item.label}</span>
@@ -91,7 +91,7 @@ export default function Navbar() {
               href="#contact"
               className="group relative inline-flex items-center gap-2 px-4 py-1.5 bg-[#F1F1F1] text-[#050505] font-mono text-xs font-semibold tracking-wider rounded-sm hover:bg-[#C4C4C4] transition-all"
             >
-              <span>TRANSMIT</span>
+              <span>CONTACT</span>
               <ArrowUpRight className="w-3.5 h-3.5 group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
             </a>
           </div>

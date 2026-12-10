@@ -59,7 +59,7 @@ export default function AboutSection() {
               </div>
 
               <div className="my-auto flex flex-col items-center justify-center space-y-4">
-                <div className="w-20 h-20 rounded-full border border-[#303030] flex items-center justify-center font-mono text-xl font-bold text-[#F1F1F1] group-hover:border-[#C4C4C4] transition-colors">
+                <div className="w-20 h-20 rounded-sm border border-[#303030] bg-[#0a0a0a] flex items-center justify-center font-mono text-xl font-bold text-[#F1F1F1] group-hover:border-[#C4C4C4] transition-colors">
                   {profileData.monogram}
                 </div>
                 <div className="font-mono text-xs text-[#C4C4C4] tracking-widest text-center">

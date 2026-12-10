@@ -33,9 +33,9 @@ export default function SelectedWorkSection({ onSelectProject }: SelectedWorkSec
             </h2>
           </div>
           <div className="font-mono text-xs text-[#858585] tracking-widest text-left md:text-right">
-            3 VERIFIED SYSTEMS CATALOGED
+            4 SYSTEMS CATALOGED
             <br />
-            ZERO PLACEHOLDER METRICS
+            PATENTS & PRODUCTION CODE
           </div>
         </div>
 
